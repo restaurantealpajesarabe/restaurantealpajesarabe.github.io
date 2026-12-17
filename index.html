@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.imgur.com; media-src 'self' https://i.imgur.com; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Al Pajes Árabe · Restaurante marroquí halal en Aranjuez</title>
+<meta name="description" content="Restaurante Al Pajes Árabe en Aranjuez: cocina típica árabe y marroquí halal. Cuscús los viernes, tajín, pollo asado, bocadillos a la plancha y dulces caseros. Calle Alpajés 52.">
+<meta name="theme-color" content="#0e1511">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🏮%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Restaurant","@id":"#restaurante","name":"Restaurante Al Pajes Árabe","description":"Restaurante de cocina típica árabe y marroquí halal en Aranjuez: cuscús los viernes, tajín, pollo, bocadillos a la plancha, desayuno marroquí y dulces caseros.","servesCuisine":["Marroquí","Árabe","Halal"],"telephone":"+34634071847","priceRange":"€","address":{"@type":"PostalAddress","streetAddress":"Calle Alpajés, 52","addressLocality":"Aranjuez","addressRegion":"Madrid","postalCode":"28300","addressCountry":"ES"},"availableLanguage":["es","ar","en","fr"],"acceptsReservations":true,"hasMenu":{"@type":"Menu","name":"Carta","hasMenuSection":[{"@type":"MenuSection","name":"Cuscús (solo los viernes)","offers":{"@type":"Offer","price":"10.00","priceCurrency":"EUR"}},{"@type":"MenuSection","name":"Especialidades de pollo"},{"@type":"MenuSection","name":"Platos combinados"},{"@type":"MenuSection","name":"Menús"},{"@type":"MenuSection","name":"Bocadillos a la plancha","offers":{"@type":"Offer","price":"6.00","priceCurrency":"EUR"}},{"@type":"MenuSection","name":"Desayuno marroquí"},{"@type":"MenuSection","name":"Pan y dulces caseros"},{"@type":"MenuSection","name":"Batidos"},{"@type":"MenuSection","name":"Bebidas"}]}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿La comida es halal?","acceptedAnswer":{"@type":"Answer","text":"Sí, Al Pajes Árabe en Aranjuez ofrece cocina halal."}},
+{"@type":"Question","name":"¿Qué días hay cuscús?","acceptedAnswer":{"@type":"Answer","text":"El cuscús se sirve solo los viernes: verduras, pollo o ternera a 10 €. El cuscús familiar se consulta."}},
+{"@type":"Question","name":"¿Dónde está el restaurante?","acceptedAnswer":{"@type":"Answer","text":"En la Calle Alpajés, 52, 28300 Aranjuez, Madrid."}},
+{"@type":"Question","name":"¿Cómo puedo reservar?","acceptedAnswer":{"@type":"Answer","text":"Por teléfono o WhatsApp en el +34 634 07 18 47, o con el formulario de la web."}}]}]}
+</script>
+<style>
+:root{--ac:#e0a526;--ac2:#0f5a3a;--on:#1a1405;--bg:#fbf6e9;--fg:#1c2a20;--card:#fff;--mut:#5d5a4c;--line:#0001;--r:18px;--s:clamp(1rem,3vw,2rem);--fs:clamp(1rem,.95rem + .3vw,1.15rem);--h1:clamp(2.3rem,7vw + .5rem,5rem);--h2:clamp(1.6rem,3.5vw + .6rem,2.8rem);--ff:"Segoe UI",system-ui,-apple-system,Roboto,"Noto Naskh Arabic","Noto Sans Arabic",sans-serif;--fd:Georgia,"Times New Roman","Noto Naskh Arabic",serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1511;--fg:#f4efe2;--card:#17211a;--mut:#b9b3a0;--line:#fff2;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1511;--fg:#f4efe2;--card:#17211a;--mut:#b9b3a0;--line:#fff2;color-scheme:dark}
+:root[data-pal="ruby"]{--ac:#d63a50;--ac2:#6b1020;--on:#fff}
+:root[data-pal="saffron"]{--ac:#f08a1c;--ac2:#7a3b00;--on:#1a0d00}
+:root[data-pal="turq"]{--ac:#1fb5aa;--ac2:#0b4f57;--on:#001a18}
+:root[data-pal="royal"]{--ac:#8b6cf0;--ac2:#2a1b6b;--on:#fff}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;height:auto}
+body{margin:0;background:var(--bg);color:var(--fg);font:var(--fs)/1.65 var(--ff);overflow-x:hidden}
+h1,h2,h3{font-family:var(--fd);line-height:1.15;margin:0}
+a{color:inherit}
+.w{width:min(1120px,100% - 2*var(--s));margin-inline:auto}
+header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.6rem}
+.logo{font:700 1.2rem var(--fd);text-decoration:none;color:var(--ac)}
+nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;opacity:.85}
+nav a:hover{color:var(--ac);opacity:1}
+@media(max-width:760px){nav{display:none}}
+.hero{position:relative;min-height:92vh;min-height:92svh;display:grid;place-items:center;text-align:center;color:#f7f0dc;background:radial-gradient(circle at 50% 0,#0000 0,#0009 70%),linear-gradient(160deg,var(--ac2),#07110b);overflow:hidden;padding:5rem 0}
+.hero::before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(from 0deg at 50% 50%,#fff1 0 15deg,#0000 0 30deg);animation:spin 120s linear infinite;opacity:.5}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .w{position:relative}
+.badge{display:inline-block;border:1px solid var(--ac);color:var(--ac);padding:.3rem 1rem;border-radius:99px;font-weight:700;letter-spacing:.08em;font-size:.85rem;background:#0006}
+.hero h1{font-size:var(--h1);margin:1rem 0 .4rem;text-shadow:0 4px 30px #000a}
+.hero h1 span{color:var(--ac)}
+.hero p{max-width:60ch;margin:0 auto 1.6rem;font-size:1.15em}
+.btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btn{border:0;cursor:pointer;font:700 1rem var(--ff);padding:.85rem 1.5rem;border-radius:99px;background:var(--ac);color:var(--on);text-decoration:none;display:inline-flex;gap:.5rem;align-items:center;transition:transform .2s,box-shadow .2s;min-height:48px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0005}
+.btn.o{background:#0000;color:inherit;border:2px solid currentColor}
+section{padding:clamp(3rem,8vw,6rem) 0}
+h2{font-size:var(--h2);margin-bottom:.4rem}
+h2::after{content:"";display:block;width:70px;height:4px;border-radius:4px;background:var(--ac);margin-top:.6rem}
+.lead{color:var(--mut);max-width:65ch}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.6rem 0}
+.tab{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:.55rem 1rem;border-radius:99px;font:600 .9rem var(--ff);min-height:44px}
+.tab[aria-selected=true]{background:var(--ac);color:var(--on);border-color:var(--ac)}
+.note{background:color-mix(in srgb,var(--ac) 14%,transparent);border-inline-start:4px solid var(--ac);padding:.7rem 1rem;border-radius:8px;margin-bottom:1rem;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1rem}
+.item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:transform .25s,border-color .25s}
+.item:hover{transform:translateY(-4px);border-color:var(--ac)}
+.item b{font-weight:600}
+.price{background:var(--ac);color:var(--on);font-weight:800;padding:.25rem .8rem;border-radius:99px;white-space:nowrap;font-size:.95rem}
+.about{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.4rem}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:1rem;margin-top:1.5rem}
+.gal figure{margin:0;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;background:linear-gradient(135deg,var(--ac2),var(--card));display:grid;place-items:center;color:var(--mut);text-align:center;padding:1rem;border:1px dashed var(--line)}
+.gal img,.gal video{width:100%;height:100%;object-fit:cover}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.2rem;margin-bottom:.7rem}
+summary{cursor:pointer;font-weight:700}
+details p{margin:.6rem 0 0;color:var(--mut)}
+footer{background:#07110b;color:#e9e2cc;padding:2.5rem 0 6rem;text-align:center;font-size:.9rem}
+footer a{color:var(--ac)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+.fab{position:fixed;z-index:40;display:flex;flex-direction:column;gap:.7rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px))}
+.fab.r{inset-inline-end:1rem}.fab.l{inset-inline-start:1rem}
+.fb{width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;font-size:1.5rem;color:#fff;box-shadow:0 8px 22px #0006;text-decoration:none;transition:transform .2s}
+.fb:hover{transform:scale(1.1)}
+.fb.wa{background:#1fa855}.fb.ph{background:#2563eb}.fb.bk{background:var(--ac);color:var(--on);animation:pulse 2.2s infinite}.fb.st{background:var(--ac2)}
+.fb.up{background:#444;display:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--ac)}70%{box-shadow:0 0 0 16px #0000}100%{box-shadow:0 0 0 0 #0000}}
+dialog{border:0;border-radius:22px;padding:0;width:min(520px,94vw);background:var(--bg);color:var(--fg);box-shadow:0 30px 80px #000a;max-height:92svh}
+dialog::backdrop{background:#000a;backdrop-filter:blur(4px)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.3rem;background:var(--ac2);color:#fff}
+.dh h3{font-size:1.25rem}
+.x{background:none;border:0;color:inherit;font-size:1.6rem;cursor:pointer;min-width:44px;min-height:44px}
+form,.sp{padding:1.2rem 1.3rem;display:grid;gap:.8rem}
+label{display:grid;gap:.25rem;font-weight:600;font-size:.9rem}
+input,select,textarea{font:inherit;padding:.7rem .8rem;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);width:100%}
+input:focus-visible,select:focus-visible,textarea:focus-visible,.btn:focus-visible,.tab:focus-visible,.fb:focus-visible,summary:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.chk{display:flex;gap:.6rem;align-items:flex-start;font-weight:400;font-size:.82rem}
+.chk input{width:auto;margin-top:.25rem}
+.hint{font-size:.85rem;color:var(--ac);min-height:1.2em}
+.row{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{cursor:pointer;border:2px solid var(--line);background:var(--card);color:var(--fg);padding:.5rem .9rem;border-radius:10px;font:600 .9rem var(--ff);min-height:44px}
+.chip[aria-pressed=true]{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 20%,var(--card))}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid var(--line);cursor:pointer}
+.sw[aria-pressed=true]{border-color:var(--fg)}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+h1,h2,h3{overflow-wrap:break-word}
+.item b{min-width:0;overflow-wrap:anywhere}
+input,select,textarea{font-size:16px}
+dialog{overflow:auto;overscroll-behavior:contain}
+form,.sp{padding-bottom:calc(1.2rem + env(safe-area-inset-bottom,0px))}
+.mb{display:none;background:none;border:1px solid var(--line);color:var(--fg);width:44px;height:44px;border-radius:12px;font-size:1.3rem;cursor:pointer}
+@media(max-width:760px){.mb{display:block}header nav{display:none;position:absolute;top:100%;inset-inline:0;flex-direction:column;gap:0;background:var(--bg);padding:.4rem var(--s) 1rem;border-bottom:1px solid var(--line)}header nav.open{display:flex}header nav a{padding:.85rem 0;font-size:1.05rem;border-bottom:1px solid var(--line)}}
+@media(min-width:761px) and (max-width:1024px){nav{gap:.8rem}nav a{font-size:.88rem}}
+@media(max-width:600px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--s));padding-inline:var(--s);padding-bottom:.4rem}.tab{flex:none}dialog{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:22px 22px 0 0;max-height:94svh}.btns .btn{width:100%;justify-content:center}}
+@media(max-width:380px){.two{grid-template-columns:1fr}.fb{width:50px;height:50px;font-size:1.3rem}.item{flex-direction:column;align-items:flex-start}}
+@media(max-height:520px) and (orientation:landscape){.hero{min-height:auto;padding:4rem 0 3rem}.fab{gap:.4rem}.fb{width:44px;height:44px;font-size:1.2rem}dialog{max-height:98svh}}
+@media(hover:none){.item:hover,.btn:hover,.fb:hover{transform:none;box-shadow:none}}
+@media(min-width:1400px){html{font-size:112.5%}.w{width:min(1280px,100% - 4*var(--s))}}
+@media(min-width:2000px){html{font-size:140%}.w{width:min(1500px,100% - 6*var(--s))}}
+@media print{header,.fab,dialog,.hero::before{display:none!important}.rv{opacity:1;transform:none}body{background:#fff;color:#000}.hero{min-height:auto;color:#000;background:none;padding:1rem 0}}
+.hero{color:#2a1d05;padding:6rem 0 4rem;background:radial-gradient(ellipse at 50% 0,#fff 0,#fff0 65%),linear-gradient(170deg,#fffaf0,#ffe7a8 70%,#ffd36b)}
+.hero::before{opacity:.2;background:repeating-conic-gradient(from 0deg at 50% 50%,#e0a52644 0 15deg,#0000 0 30deg)}
+.hero h1{text-shadow:none;color:#1c2a20}
+.hero h1 span{color:#b06f00}
+.hero .badge{background:#fff;color:#7a4b00;border-color:var(--ac)}
+.hero .btn.o{color:#2a1d05}
+.vit{position:relative;margin:0 auto 1.6rem;width:min(100%,880px);aspect-ratio:16/9;border-radius:26px;padding:8px;background:linear-gradient(135deg,#fff3c4,var(--ac),#fff3c4);box-shadow:0 0 0 1px #fff8,0 25px 70px #e0a52688,0 0 90px #fff9;overflow:hidden}
+.vit video{width:100%;height:100%;object-fit:cover;border-radius:19px;display:block;background:#fff3d0;filter:brightness(1.08) saturate(1.1)}
+.vit .gl{position:absolute;inset:8px;border-radius:19px;pointer-events:none;background:linear-gradient(115deg,#fff7 0,#fff0 38%)}
+@media(max-width:600px){.vit{aspect-ratio:4/3;border-radius:20px}.vit video,.vit .gl{border-radius:14px}}
+.vit{display:block;aspect-ratio:auto;width:min(100%,960px);padding:0;background:none;border-radius:18px;box-shadow:0 18px 50px #0003}
+.vit video{width:100%;height:auto;max-height:80vh;max-height:80svh;object-fit:contain;border-radius:18px;background:#000;filter:none}
+.vit .gl{display:none}
+.vit{overflow:visible;margin-bottom:clamp(3rem,14vw,8rem);box-shadow:0 0 0 2px #fffc,0 0 0 4px var(--ac),0 18px 50px #0003}
+.vit video{-webkit-box-reflect:below 6px linear-gradient(transparent 62%,#fff6)}
+.vit .gl{display:block;inset:0;border-radius:18px;background:linear-gradient(115deg,#fff6 0,#fff0 32%,#fff0 70%,#fff3 100%)}
+.fb.lgl{background:#6b4a12}
+.lk{background:var(--ac);border:0;color:var(--on);border-radius:99px;cursor:pointer;font:700 .95rem var(--ff);min-height:44px;padding:.6rem 1.4rem;margin-top:.5rem}
+.lg{max-height:55vh;overflow:auto;padding-inline-end:.4rem}
+.lg h4{font:700 1.05rem var(--fd);margin:1.1rem 0 .3rem;color:var(--ac)}
+.lg p,.lg li{color:var(--mut);font-size:.95rem;margin:.3rem 0}
+.lg ul{padding-inline-start:1.2rem}
+@media(min-width:601px){#leg{width:min(780px,96vw)}}
+.ckb{position:fixed;z-index:60;inset-inline:.8rem;bottom:calc(.8rem + env(safe-area-inset-bottom,0px));max-width:600px;margin-inline:auto;background:var(--card);color:var(--fg);border:2px solid var(--ac);border-radius:20px;padding:1rem 1.2rem;box-shadow:0 20px 60px #000a;display:grid;gap:.6rem}
+.ckb[hidden]{display:none}
+.ckb p{margin:0;font-size:.9rem;color:var(--mut)}
+.ckb .btn{flex:1 1 28%;padding:.7rem .5rem;font-size:.9rem;justify-content:center}
+.lk2{background:none;border:0;color:var(--ac);text-decoration:underline;cursor:pointer;font:inherit;padding:0}
+.vph{aspect-ratio:16/9;display:grid;place-content:center;justify-items:center;gap:.8rem;text-align:center;padding:1.5rem;border-radius:18px;background:linear-gradient(135deg,#fff3c4,#ffe08a);color:#2a1d05}
+.ct{border-collapse:collapse;width:100%;font-size:.82rem}.ct th,.ct td{border:1px solid var(--line);padding:.4rem .5rem;text-align:start;vertical-align:top;color:var(--mut)}.ct th{color:var(--fg)}
+.rsum{display:flex;gap:1rem;align-items:center;margin:1.2rem 0}
+.rsum .big{font:800 3.2rem var(--fd);color:var(--ac);line-height:1}
+.stars{color:#f5b301;letter-spacing:.1em;font-size:1.1rem;line-height:1.2}
+.rcar{display:flex;align-items:stretch;gap:.5rem}
+.rtrack{flex:1;min-width:0;display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:.6rem .2rem 1rem;overscroll-behavior-x:contain}
+.rtrack::-webkit-scrollbar{display:none}
+.rc{flex:0 0 min(88%,380px);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.2rem;display:flex;flex-direction:column;gap:.8rem;position:relative;transition:transform .25s,border-color .25s}
+.rc:hover{border-color:var(--ac);transform:translateY(-4px)}
+.rc::after{content:"”";position:absolute;inset-block-start:.2rem;inset-inline-end:1rem;font:700 4rem var(--fd);color:var(--ac);opacity:.25;line-height:1}
+.rc p{margin:0;font-size:.98rem}
+.rh{display:flex;gap:.7rem;align-items:center}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;flex:none}
+.src{margin-inline-start:auto;font-size:.72rem;font-weight:700;border:1px solid var(--line);border-radius:99px;padding:.15rem .6rem;color:var(--mut)}
+.rbtn{align-self:center;flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1.6rem;cursor:pointer;line-height:1}
+.rbtn:hover{background:var(--ac);color:var(--on)}
+:root[dir="rtl"] .rbtn{transform:scaleX(-1)}
+.rdots{display:flex;justify-content:center;gap:.4rem;margin-bottom:1rem;flex-wrap:wrap}
+.dot{width:12px;height:12px;border-radius:99px;border:0;background:var(--line);cursor:pointer;padding:0;transition:width .25s,background .25s;position:relative}
+.dot::before{content:"";position:absolute;inset:-16px -4px}
+.dot[aria-current=true]{background:var(--ac);width:26px}
+.rnote{font-size:.8rem;color:var(--mut);margin:.2rem 0 1rem}
+@media(max-width:600px){.rbtn{display:none}}
+@media(min-width:900px){.rc{flex-basis:calc((100% - 2rem)/3)}}
+@property --ac{syntax:"<color>";inherits:true;initial-value:#e0a526}
+@property --ac2{syntax:"<color>";inherits:true;initial-value:#0f5a3a}
+:root{transition:--ac 1.6s ease,--ac2 1.6s ease}
+.hero{background:radial-gradient(ellipse at 50% 0,#fff 0,#fff0 65%),linear-gradient(170deg,#fffdf5,color-mix(in srgb,var(--ac) 30%,#fff) 70%,color-mix(in srgb,var(--ac) 55%,#fff))}
+.hero::before{background:repeating-conic-gradient(from 0deg at 50% 50%,color-mix(in srgb,var(--ac) 30%,transparent) 0 15deg,#0000 0 30deg)}
+.hero h1 span{color:color-mix(in srgb,var(--ac) 65%,#000)}
+.vph{background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 25%,#fff),color-mix(in srgb,var(--ac) 55%,#fff))}
+#ltabs{display:none}
+.flags{display:flex;gap:.45rem}
+.fl{position:relative;width:38px;height:28px;padding:2px;border-radius:7px;border:2px solid var(--line);background:none;cursor:pointer;opacity:.75;transition:transform .2s,opacity .2s}
+.fl::after{content:"";position:absolute;inset:-8px -3px}
+.fl svg{width:100%;height:100%;display:block;border-radius:3px}
+.fl[aria-pressed=true]{border-color:var(--ac);opacity:1;transform:scale(1.1)}
+@media(max-width:380px){.logo{font-size:1rem}.flags{gap:.25rem}.fl{width:34px}}
+.aiw{position:relative;align-self:flex-end}
+.fb.ai{position:relative;width:66px;height:66px;background:#fff;border:3px solid var(--ac);padding:0;overflow:hidden;font-size:1.8rem;animation:pulse 2.4s infinite}
+.alg{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.alg[hidden],.aie[hidden]{display:none}
+.tip{position:absolute;inset-inline-end:calc(100% + .6rem);top:50%;transform:translateY(-50%);background:var(--card);color:var(--fg);border:1px solid var(--ac);padding:.5rem .8rem;border-radius:14px;white-space:nowrap;font-size:.85rem;box-shadow:0 8px 24px #0004}
+.tip[hidden]{display:none}
+.aip{position:fixed;z-index:50;inset-inline-end:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));width:min(390px,calc(100vw - 1.6rem));height:min(580px,calc(100svh - 5rem));display:flex;flex-direction:column;background:var(--bg);color:var(--fg);border:1px solid var(--ac);border-radius:22px;box-shadow:0 30px 80px #000a;overflow:hidden}
+.aip[hidden]{display:none}
+.aih{display:flex;gap:.7rem;align-items:center;padding:.8rem 1rem;background:var(--ac2);color:#fff}
+.aih small{display:block;opacity:.85}
+.aav{width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;flex:none}
+.aih .x{margin-inline-start:auto}
+.aim{flex:1;overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem}
+.m{max-width:88%;padding:.6rem .9rem;border-radius:16px;font-size:.95rem;overflow-wrap:anywhere}
+.m.a{background:var(--card);border:1px solid var(--line);align-self:flex-start;border-end-start-radius:4px}
+.m.u{background:var(--ac);color:var(--on);align-self:flex-end;border-end-end-radius:4px}
+.m.a2{background:none;padding:0;align-self:flex-start}
+.m.typing{opacity:.6}
+.aic{display:flex;gap:.4rem;overflow-x:auto;padding:.2rem 1rem .6rem;scrollbar-width:none}
+.aic .chip{flex:none;font-size:.82rem;padding:.4rem .8rem;min-height:36px}
+.aif{display:flex;gap:.5rem;padding:.6rem 1rem;border-top:1px solid var(--line)}
+.aif input{flex:1}
+.aif .btn{padding:.6rem 1rem}
+.aiwa{display:block;text-align:center;padding:.6rem .5rem calc(.6rem + env(safe-area-inset-bottom,0px));font-size:.88rem;background:#1fa855;color:#fff;text-decoration:none;font-weight:700}
+@media(max-width:600px){.aip{inset-inline:.4rem;width:auto;height:min(78svh,620px)}}
+.gal{grid-template-columns:repeat(3,1fr)}
+.gal figure{border-style:solid;padding:0;position:relative;transition:transform .3s,box-shadow .3s}
+.gal figure:hover{transform:translateY(-4px);box-shadow:0 14px 34px #0003}
+.gal figure img{transition:transform .6s}
+.gal figure:hover img{transform:scale(1.06)}
+.gal button{all:unset;display:block;width:100%;height:100%;cursor:zoom-in;overflow:hidden}
+.gal button:focus-visible{outline:3px solid var(--ac);outline-offset:-3px}
+.gal .gph{grid-column:1/-1;aspect-ratio:auto;padding:3rem 1.5rem}
+@media(max-width:600px){.gal{grid-template-columns:1fr 1fr;gap:.6rem}.gal figure:first-child:not(.gph){grid-column:span 2}}
+#lb{width:min(96vw,1000px);background:#000;color:#fff;padding:0;overflow:hidden}
+#lb .x{position:absolute;top:.4rem;inset-inline-end:.4rem;z-index:2;background:#0009;border-radius:50%}
+#lbi{display:block;width:100%;max-height:78vh;max-height:78svh;object-fit:contain;background:#000}
+.lbn{display:flex;justify-content:center;align-items:center;gap:1rem;padding:.6rem}
+.lbb{width:44px;height:44px;border-radius:50%;border:1px solid #fff5;background:#fff2;color:#fff;font-size:1.5rem;cursor:pointer;line-height:1}
+:root[dir="rtl"] .lbb{transform:scaleX(-1)}
+.htop{font:700 clamp(1.15rem,3.4vw + .4rem,2.1rem)/1.25 var(--fd);color:#1c2a20;margin:0 0 1.2rem;text-wrap:balance}
+.htop::after{content:"";display:block;width:80px;height:4px;border-radius:4px;background:var(--ac);margin:.6rem auto 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#top">🏮 Al Pajes Árabe</a>
+<nav id="nv" aria-label="Principal"><a href="#carta" data-i="n_menu"></a><a href="#nosotros" data-i="n_about"></a><a href="#opiniones" data-i="n_rev"></a><a href="#galeria" data-i="n_gal"></a><a href="#faq" data-i="n_faq"></a><a href="#contacto" data-i="n_contact"></a></nav><div class="flags" id="flags" role="group" aria-label="Language"></div><button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nv">☰</button></div></header>
+<main id="top">
+<section class="hero" aria-labelledby="h1"><div class="w">
+<p class="htop" data-i="hero_top"></p>
+<figure class="vit"><div class="vph" id="vph"><p data-i="ck_vph"></p><button class="btn" data-ck="media" data-i="ck_vgo"></button></div><video id="vid" data-src="https://i.imgur.com/FjoCWxM.mp4" style="display:none" autoplay muted loop playsinline controls preload="metadata" aria-label="Al Pajes Árabe"></video><span class="gl"></span></figure>
+<span class="badge" data-i="halal"></span>
+<h1 id="h1">Al Pajes <span data-i="arabe"></span></h1>
+<p data-i="hero"></p>
+<div class="btns"><button class="btn" data-open="res">📅 <span data-i="reserve"></span></button><a class="btn o" href="#carta">🍽️ <span data-i="seemenu"></span></a></div>
+</div></section>
+
+<section id="carta" aria-labelledby="h-carta"><div class="w rv">
+<h2 id="h-carta" data-i="n_menu"></h2><p class="lead" data-i="menu_lead"></p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div id="note" class="note" hidden></div>
+<div class="grid" id="items" role="tabpanel"></div>
+</div></section>
+
+<section id="nosotros" aria-labelledby="h-about"><div class="w rv">
+<article class="about"><div><h2 id="h-about" data-i="n_about"></h2><p data-i="about1"></p><p class="lead" data-i="about2"></p></div>
+<aside class="card"><ul class="facts"><li>🕌 <span data-i="f1"></span></li><li>🥘 <span data-i="f2"></span></li><li>🍵 <span data-i="f3"></span></li><li>🥐 <span data-i="f4"></span></li><li>👨‍👩‍👧 <span data-i="f5"></span></li></ul></aside></article>
+</div></section>
+
+<section id="opiniones" aria-labelledby="h-rev"><div class="w rv">
+<h2 id="h-rev" data-i="n_rev"></h2><p class="lead" data-i="rev_lead"></p>
+<div class="rsum"><b class="big" id="rbig">4,8</b><div><div class="stars" aria-hidden="true">★★★★★</div><span id="rcount" data-i="rev_n"></span></div></div>
+<div class="rcar"><button class="rbtn" id="rprev" aria-label="‹">‹</button><div class="rtrack" id="rtrack" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Google"></div><button class="rbtn" id="rnext" aria-label="›">›</button></div>
+<div class="rdots" id="rdots"></div>
+<p class="rnote" data-i="rev_note"></p>
+<a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Al+Pajes+restaurante+arabe+Aranjuez" target="_blank" rel="noopener noreferrer" data-i="rev_all"></a>
+</div></section>
+
+<section id="galeria" aria-labelledby="h-gal"><div class="w rv">
+<h2 id="h-gal" data-i="n_gal"></h2><p class="lead" data-i="gal_lead"></p><div class="gal" id="gal"></div>
+</div></section>
+
+<section id="faq" aria-labelledby="h-faq"><div class="w rv">
+<h2 id="h-faq" data-i="n_faq"></h2><div id="faqs"></div>
+</div></section>
+
+<section id="contacto" aria-labelledby="h-c"><div class="w rv">
+<h2 id="h-c" data-i="n_contact"></h2>
+<div class="about"><div class="card"><ul class="facts">
+<li>📍 Calle Alpajés, 52 · 28300 Aranjuez, Madrid</li>
+<li>📞 <a href="tel:+34634071847">+34 634 07 18 47</a></li>
+<li>💬 <a href="https://wa.me/34634071847" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+<li>🗺️ <a href="https://www.google.com/maps/search/?api=1&query=Calle+Alpaj%C3%A9s+52+Aranjuez" target="_blank" rel="noopener noreferrer" data-i="map"></a></li></ul></div>
+<div><p data-i="cta_text"></p><button class="btn" data-open="res">📅 <span data-i="reserve"></span></button></div></div>
+</div></section>
+</main>
+<footer><div class="w"><p>© 2026 Restaurante Al Pajes Árabe · Aranjuez · <span data-i="halal"></span></p><p data-i="priv"></p><p><button class="lk" data-ck="pol" data-i="n_legal"></button> <button class="lk" data-ck="cfg">🍪 Cookies</button></p></div></footer>
+
+<div class="fab l"><button class="fb st" data-open="set" aria-label="Idioma y colores / Language & colors">🌐</button></div>
+<div class="fab r">
+<div class="aiw"><span class="tip" id="tip" hidden data-i="ai_tip"></span><button class="fb ai" id="aib" aria-label="Chat" aria-expanded="false"><span class="aie">🏮</span><img class="alg" data-src="https://i.imgur.com/ZjarFU5.jpeg" alt="" hidden></button></div>
+<button class="fb up" id="up" aria-label="↑">↑</button>
+<a class="fb wa" href="https://wa.me/34634071847" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">💬</a>
+<a class="fb ph" href="tel:+34634071847" aria-label="Tel">📞</a>
+<button class="fb bk" data-open="res" aria-label="Reservar">📅</button></div>
+
+<dialog id="res" aria-labelledby="rt"><div class="dh"><h3 id="rt" data-i="reserve"></h3><button class="x" data-close aria-label="×">×</button></div>
+<form id="f" novalidate autocomplete="on">
+<label><span data-i="l_name"></span><input name="n" required maxlength="60" autocomplete="name"></label>
+<label><span data-i="l_tel"></span><input name="t" type="tel" required maxlength="20" inputmode="tel" autocomplete="tel"></label>
+<div class="two"><label><span data-i="l_date"></span><input name="d" type="date" required></label><label><span data-i="l_time"></span><input name="h" type="time" required></label></div>
+<label><span data-i="l_pax"></span><select name="p"></select></label>
+<label><span data-i="l_msg"></span><textarea name="m" rows="2" maxlength="300"></textarea></label>
+<label class="chk"><input type="checkbox" name="c" required><span data-i="consent"></span></label>
+<div class="hint" id="hint" role="status"></div>
+<button class="btn" type="submit">💬 <span data-i="send"></span></button></form></dialog>
+
+<dialog id="set" aria-labelledby="st"><div class="dh"><h3 id="st">🌐 / 🎨</h3><button class="x" data-close aria-label="×">×</button></div>
+<div class="sp"><b data-i="s_lang"></b><div class="row" id="langs"></div>
+<b data-i="s_theme"></b><div class="row" id="themes"></div>
+<b data-i="s_color"></b><div class="row" id="pals"></div></div></dialog>
+
+<dialog id="leg" aria-labelledby="lt"><div class="dh"><h3 id="lt" data-i="n_legal"></h3><button class="x" data-close aria-label="×">×</button></div><div class="sp"><div class="tabs" id="ltabs" role="tablist"></div><div class="lg" id="lbody"></div></div></dialog>
+<dialog id="lb" aria-label="Galería"><button class="x" data-close aria-label="×">×</button><img id="lbi" alt=""><div class="lbn"><button class="lbb" id="lbp" aria-label="‹">‹</button><span id="lbc"></span><button class="lbb" id="lbx" aria-label="›">›</button></div></dialog>
+<div class="aip" id="aip" hidden role="dialog" aria-labelledby="ait"><div class="aih"><span class="aav"><span class="aie">🏮</span><img class="alg" data-src="https://i.imgur.com/ZjarFU5.jpeg" alt="" hidden></span><div><b id="ait" data-i="ai_t"></b><small data-i="ai_s"></small></div><button class="x" id="aix" aria-label="×">×</button></div><div class="aim" id="aim" aria-live="polite"></div><div class="aic" id="aic"></div><form class="aif" id="aif" autocomplete="off"><input id="aiq" maxlength="200"><button class="btn" aria-label="→">➤</button></form><a class="aiwa" id="aiwa" href="https://wa.me/34634071847" target="_blank" rel="noopener noreferrer"></a></div>
+<div id="ckb" class="ckb" role="region" aria-labelledby="ckt" hidden></div>
+<dialog id="ckd" aria-labelledby="ckt2"><div class="dh"><h3 id="ckt2" data-i="ck_t"></h3><button class="x" data-close aria-label="×">×</button></div><div class="sp" id="ckp"></div></dialog>
+<script>
+"use strict";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const ST={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+/* ---- i18n ---- */
+const L={
+es:{n_menu:"Carta",n_about:"Sobre nosotros",n_gal:"Galería",n_faq:"Preguntas",n_contact:"Contacto",halal:"☪ 100% HALAL · حلال",arabe:"Árabe",hero:"Cocina típica árabe y marroquí en Aranjuez. Sabor, tradición y calidad en cada plato.",reserve:"Reservar mesa",seemenu:"Ver la carta",menu_lead:"Platos caseros preparados al momento. Precios en euros.",consult:"Consultar",
+about1:"En Al Pajes Árabe llevamos a tu mesa los sabores auténticos de Marruecos: cuscús, tajines, pollo asado, panes y dulces hechos en casa.",about2:"Un rincón de tradición árabe en el corazón de Aranjuez, con trato cercano, raciones generosas y cocina halal para toda la familia.",f1:"Cocina 100% halal",f2:"Cuscús todos los viernes",f3:"Té marroquí y desayuno tradicional",f4:"Pan y dulces caseros",f5:"Menús y pollo asado familiar",
+gal_lead:"Próximamente: fotos y vídeos de nuestros platos y del local.",ph:"Tu foto o vídeo aquí",cta_text:"¿Quieres venir? Reserva tu mesa en segundos y te confirmamos por WhatsApp.",map:"Ver en Google Maps",priv:"Tus datos del formulario solo se usan para gestionar tu reserva por WhatsApp (RGPD). No guardamos nada en esta web.",
+l_name:"Nombre",l_tel:"Teléfono",l_date:"Fecha",l_time:"Hora",l_pax:"Personas",l_msg:"Comentarios (opcional)",consent:"Acepto que mis datos se usen para gestionar mi reserva (RGPD).",send:"Enviar por WhatsApp",err:"Revisa los campos obligatorios.",fri:"¡Es viernes: hay cuscús!",s_lang:"Idioma",s_theme:"Tema",s_color:"Colores",t_auto:"Auto",t_dark:"Oscuro",t_light:"Claro",
+c_fri:"Cuscús · viernes",c_pol:"Pollo",c_com:"Combinados",c_men:"Menús",c_boc:"Bocadillos",c_des:"Desayuno",c_pan:"Pan y dulces",c_bat:"Batidos",c_beb:"Bebidas",
+nt_fri:"Cuscús solo los viernes. Cuscús familiar: se consulta.",nt_pol:"Cuscús royale con verduras, garbanzos, pasas y ciruelas · Tajín con verduras, patatas fritas y aceitunas.",nt_com:"Con ensalada, patatas fritas, pan, bebida y salsas.",nt_men:"Bocadillo: patatas + bebida · Tajín: patatas fritas, pan, bebida 0,33 L y salsas · Pollo asado: patatas fritas, pan, bebida 2 L y salsas.",nt_boc:"Ofertas especiales: bocadillos a la plancha.",nt_des:"Con aceite de oliva · café con leche o té marroquí grande.",nt_bat:"Tamaño grande, con frutos secos y leche.",
+q:[["¿La comida es halal?","Sí, toda nuestra cocina es halal."],["¿Qué días hay cuscús?","Solo los viernes: verduras, pollo o ternera a 10 €. El cuscús familiar se consulta."],["¿Dónde estáis?","Calle Alpajés, 52, 28300 Aranjuez (Madrid)."],["¿Cómo reservo?","Con el botón Reservar, por WhatsApp o llamando al +34 634 07 18 47."]]},
+en:{n_menu:"Menu",n_about:"About us",n_gal:"Gallery",n_faq:"FAQ",n_contact:"Contact",halal:"☪ 100% HALAL · حلال",arabe:"Arabe",hero:"Authentic Arab and Moroccan cuisine in Aranjuez. Flavour, tradition and quality in every dish.",reserve:"Book a table",seemenu:"See the menu",menu_lead:"Homemade dishes prepared to order. Prices in euros.",consult:"Ask",
+about1:"At Al Pajes Árabe we bring the authentic flavours of Morocco to your table: couscous, tagines, roast chicken, homemade bread and sweets.",about2:"A corner of Arab tradition in the heart of Aranjuez, with friendly service, generous portions and halal food for the whole family.",f1:"100% halal cuisine",f2:"Couscous every Friday",f3:"Moroccan tea and traditional breakfast",f4:"Homemade bread and sweets",f5:"Menus and family roast chicken",
+gal_lead:"Coming soon: photos and videos of our dishes and restaurant.",ph:"Your photo or video here",cta_text:"Want to visit? Book your table in seconds and we'll confirm on WhatsApp.",map:"Open in Google Maps",priv:"Form data is only used to arrange your booking via WhatsApp (GDPR). Nothing is stored on this site.",
+l_name:"Name",l_tel:"Phone",l_date:"Date",l_time:"Time",l_pax:"Guests",l_msg:"Notes (optional)",consent:"I agree my data is used to manage my booking (GDPR).",send:"Send via WhatsApp",err:"Please check the required fields.",fri:"It's Friday: couscous day!",s_lang:"Language",s_theme:"Theme",s_color:"Colours",t_auto:"Auto",t_dark:"Dark",t_light:"Light",
+c_fri:"Couscous · Fri",c_pol:"Chicken",c_com:"Combos",c_men:"Menus",c_boc:"Sandwiches",c_des:"Breakfast",c_pan:"Bread & sweets",c_bat:"Smoothies",c_beb:"Drinks",
+nt_fri:"Couscous on Fridays only. Family couscous: ask us.",nt_pol:"Royale couscous with vegetables, chickpeas, raisins and plums · Tagine with vegetables, fries and olives.",nt_com:"With salad, fries, bread, drink and sauces.",nt_men:"Sandwich: fries + drink · Tagine: fries, bread, 0.33 L drink and sauces · Roast chicken: fries, bread, 2 L drink and sauces.",nt_boc:"Special offers: grilled sandwiches.",nt_des:"With olive oil · coffee with milk or large Moroccan tea.",nt_bat:"Large size, with nuts and milk.",
+q:[["Is the food halal?","Yes, all our cooking is halal."],["Which days is there couscous?","Fridays only: vegetable, chicken or veal at €10. Family couscous on request."],["Where are you?","Calle Alpajés 52, 28300 Aranjuez (Madrid)."],["How do I book?","Use the Book button, WhatsApp, or call +34 634 07 18 47."]]},
+fr:{n_menu:"Carte",n_about:"À propos",n_gal:"Galerie",n_faq:"FAQ",n_contact:"Contact",halal:"☪ 100% HALAL · حلال",arabe:"Arabe",hero:"Cuisine arabe et marocaine authentique à Aranjuez. Saveur, tradition et qualité dans chaque plat.",reserve:"Réserver",seemenu:"Voir la carte",menu_lead:"Plats maison préparés à la commande. Prix en euros.",consult:"Nous consulter",
+about1:"Chez Al Pajes Árabe, nous servons les saveurs authentiques du Maroc : couscous, tajines, poulet rôti, pains et douceurs maison.",about2:"Un coin de tradition arabe au cœur d'Aranjuez, avec un accueil chaleureux, des portions généreuses et une cuisine halal pour toute la famille.",f1:"Cuisine 100% halal",f2:"Couscous tous les vendredis",f3:"Thé marocain et petit-déjeuner traditionnel",f4:"Pain et douceurs maison",f5:"Menus et poulet rôti familial",
+gal_lead:"Bientôt : photos et vidéos de nos plats et du restaurant.",ph:"Votre photo ou vidéo ici",cta_text:"Envie de venir ? Réservez en quelques secondes, confirmation par WhatsApp.",map:"Ouvrir dans Google Maps",priv:"Les données du formulaire servent uniquement à gérer votre réservation via WhatsApp (RGPD). Rien n'est stocké.",
+l_name:"Nom",l_tel:"Téléphone",l_date:"Date",l_time:"Heure",l_pax:"Personnes",l_msg:"Remarques (facultatif)",consent:"J'accepte l'utilisation de mes données pour ma réservation (RGPD).",send:"Envoyer par WhatsApp",err:"Vérifiez les champs obligatoires.",fri:"C'est vendredi : couscous !",s_lang:"Langue",s_theme:"Thème",s_color:"Couleurs",t_auto:"Auto",t_dark:"Sombre",t_light:"Clair",
+c_fri:"Couscous · ven.",c_pol:"Poulet",c_com:"Assiettes",c_men:"Menus",c_boc:"Sandwichs",c_des:"Petit-déj.",c_pan:"Pain & douceurs",c_bat:"Smoothies",c_beb:"Boissons",
+nt_fri:"Couscous le vendredi uniquement. Couscous familial : nous consulter.",nt_pol:"Couscous royal aux légumes, pois chiches, raisins secs et prunes · Tajine aux légumes, frites et olives.",nt_com:"Avec salade, frites, pain, boisson et sauces.",nt_men:"Sandwich : frites + boisson · Tajine : frites, pain, boisson 0,33 L et sauces · Poulet rôti : frites, pain, boisson 2 L et sauces.",nt_boc:"Offres spéciales : sandwichs à la plancha.",nt_des:"À l'huile d'olive · café au lait ou grand thé marocain.",nt_bat:"Grande taille, aux fruits secs et au lait.",
+q:[["La cuisine est-elle halal ?","Oui, toute notre cuisine est halal."],["Quels jours y a-t-il du couscous ?","Le vendredi uniquement : légumes, poulet ou veau à 10 €. Couscous familial sur demande."],["Où êtes-vous ?","Calle Alpajés 52, 28300 Aranjuez (Madrid)."],["Comment réserver ?","Via le bouton Réserver, WhatsApp ou au +34 634 07 18 47."]]},
+ar:{n_menu:"قائمة الطعام",n_about:"من نحن",n_gal:"المعرض",n_faq:"أسئلة",n_contact:"اتصل بنا",halal:"☪ حلال 100%",arabe:"العربي",hero:"مطبخ عربي ومغربي أصيل في أرانخويث. نكهة وتقاليد وجودة في كل طبق.",reserve:"احجز طاولة",seemenu:"شاهد القائمة",menu_lead:"أطباق منزلية تُحضَّر عند الطلب. الأسعار باليورو.",consult:"اسأل",
+about1:"في مطعم الباخيس العربي نقدّم لك نكهات المغرب الأصيلة: الكسكس والطاجين والدجاج المشوي والخبز والحلويات البيتية.",about2:"ركن من التقاليد العربية في قلب أرانخويث، بخدمة ودودة وحصص سخية وطعام حلال لجميع أفراد العائلة.",f1:"مطبخ حلال 100%",f2:"كسكس كل يوم جمعة",f3:"الشاي المغربي والفطور التقليدي",f4:"خبز وحلويات بيتية",f5:"وجبات ودجاج مشوي عائلي",
+gal_lead:"قريبًا: صور وفيديوهات لأطباقنا والمطعم.",ph:"صورتك أو الفيديو هنا",cta_text:"تريد الزيارة؟ احجز طاولتك في ثوانٍ ونؤكد لك عبر واتساب.",map:"افتح في خرائط جوجل",priv:"تُستخدم بيانات النموذج فقط لتنظيم حجزك عبر واتساب (GDPR). لا نخزّن أي شيء.",
+l_name:"الاسم",l_tel:"الهاتف",l_date:"التاريخ",l_time:"الوقت",l_pax:"عدد الأشخاص",l_msg:"ملاحظات (اختياري)",consent:"أوافق على استخدام بياناتي لإدارة حجزي (GDPR).",send:"إرسال عبر واتساب",err:"تحقق من الحقول المطلوبة.",fri:"اليوم الجمعة: كسكس!",s_lang:"اللغة",s_theme:"المظهر",s_color:"الألوان",t_auto:"تلقائي",t_dark:"داكن",t_light:"فاتح",
+c_fri:"كسكس · الجمعة",c_pol:"دجاج",c_com:"أطباق مشكلة",c_men:"وجبات",c_boc:"ساندويتش",c_des:"فطور",c_pan:"خبز وحلويات",c_bat:"عصائر مخفوقة",c_beb:"مشروبات",
+nt_fri:"الكسكس يوم الجمعة فقط. الكسكس العائلي: اسأل.",nt_pol:"كسكس رويال بالخضار والحمص والزبيب والخوخ · طاجين بالخضار والبطاطس المقلية والزيتون.",nt_com:"مع سلطة وبطاطس مقلية وخبز ومشروب وصلصات.",nt_men:"ساندويتش: بطاطس + مشروب · طاجين: بطاطس وخبز ومشروب 0.33 ل وصلصات · دجاج مشوي: بطاطس وخبز ومشروب 2 ل وصلصات.",nt_boc:"عروض خاصة: ساندويتشات مشوية.",nt_des:"بزيت الزيتون · قهوة بالحليب أو شاي مغربي كبير.",nt_bat:"حجم كبير، بالمكسرات والحليب.",
+q:[["هل الطعام حلال؟","نعم، كل مطبخنا حلال."],["أي أيام يوجد الكسكس؟","يوم الجمعة فقط: خضار أو دجاج أو لحم عجل بـ 10 €. الكسكس العائلي عند الطلب."],["أين تقعون؟","Calle Alpajés 52، 28300 أرانخويث (مدريد)."],["كيف أحجز؟","عبر زر الحجز أو واتساب أو الاتصال بـ 634 07 18 47 34+."]]}
+};
+const NAMES={es:"Español",en:"English",fr:"Français",ar:"العربية"};
+/* ---- carta: [es|en|fr|ar, precio] ---- */
+const M={
+fri:[["Cuscús de verduras|Vegetable couscous|Couscous aux légumes|كسكس بالخضار",10],["Cuscús de pollo|Chicken couscous|Couscous au poulet|كسكس بالدجاج",10],["Cuscús de ternera|Veal couscous|Couscous au veau|كسكس بلحم العجل",10],["Cuscús familiar|Family couscous|Couscous familial|كسكس عائلي",null]],
+pol:[["Cuscús de pollo royale|Royale chicken couscous|Couscous royal au poulet|كسكس رويال بالدجاج",9],["Tajín de pollo royale|Royale chicken tagine|Tajine royal au poulet|طاجين رويال بالدجاج",7.5],["Pollo (1 persona)|Chicken (1 person)|Poulet (1 pers.)|دجاج (شخص واحد)",8.5],["Pollo (2 personas)|Chicken (2 people)|Poulet (2 pers.)|دجاج (شخصان)",17],["Pollo (4 personas)|Chicken (4 people)|Poulet (4 pers.)|دجاج (4 أشخاص)",null],["Filete de pollo (arroz o patatas)|Chicken fillet (rice or fries)|Filet de poulet (riz ou frites)|شرائح دجاج (أرز أو بطاطس)",8],["Plato combinado (filete, arroz, huevos, patatas)|Combo (fillet, rice, eggs, fries)|Assiette (filet, riz, œufs, frites)|طبق مشكل (دجاج، أرز، بيض، بطاطس)",9]],
+com:[["Pollo a la plancha|Grilled chicken|Poulet à la plancha|دجاج مشوي",10],["Gambas a la plancha|Grilled prawns|Crevettes à la plancha|جمبري مشوي",10],["Hígado a la plancha|Grilled liver|Foie à la plancha|كبدة مشوية",10],["Ternera a la plancha|Grilled veal|Veau à la plancha|لحم عجل مشوي",10],["Mixto a la plancha|Mixed grill|Mixte à la plancha|مشاوي مشكلة",10]],
+men:[["Bocadillo de pollo a la plancha|Grilled chicken sandwich|Sandwich poulet plancha|ساندويتش دجاج مشوي",8],["Tajín de ternera|Veal tagine|Tajine de veau|طاجين لحم العجل",12],["Pollo asado entero grande · familiar|Whole roast chicken · family|Poulet rôti entier · familial|دجاج مشوي كامل · عائلي",18]],
+boc:[["Bocadillo de pollo|Chicken sandwich|Sandwich poulet|ساندويتش دجاج",6],["Bocadillo de carne picada|Minced meat sandwich|Sandwich viande hachée|ساندويتش لحم مفروم",6],["Bocadillo mixto|Mixed sandwich|Sandwich mixte|ساندويتش مشكل",6],["Bocadillo de ternera|Veal sandwich|Sandwich veau|ساندويتش لحم عجل",6],["Bocadillo de hígados|Liver sandwich|Sandwich foie|ساندويتش كبدة",6],["Bocadillo de gambas|Prawn sandwich|Sandwich crevettes|ساندويتش جمبري",6]],
+des:[["Huevos fritos, queso y mortadela|Fried eggs, cheese & mortadella|Œufs frits, fromage et mortadelle|بيض مقلي وجبن ومرتديلا",4.5],["Pan de maíz con queso y aceite|Corn bread with cheese & oil|Pain de maïs, fromage et huile|خبز الذرة بالجبن والزيت",3.5]],
+pan:[["Pan de la casa|House bread|Pain maison|خبز البيت",1.5],["Bograir|Baghrir|Baghrir|بغرير",1.5],["Dulces típicos de Marruecos (unidad)|Moroccan sweets (each)|Douceurs marocaines (pièce)|حلويات مغربية (للقطعة)",1.5],["Rgaif (crêpe con miel, mantequilla o queso)|Rghaif (crêpe, honey, butter or cheese)|Rghaïf (crêpe, miel, beurre ou fromage)|رغايف (بالعسل أو الزبدة أو الجبن)",1.5],["Harcha (pan dulce de sémola)|Harcha (semolina bread)|Harcha (pain de semoule)|حرشة (خبز السميد)",1.5],["Bizcocho casero|Homemade sponge cake|Gâteau maison|كيك بيتي",1]],
+bat:[["Batido grande con frutos secos y leche|Large smoothie, nuts & milk|Grand smoothie, fruits secs et lait|عصير مخفوق كبير بالمكسرات والحليب",4]],
+beb:[["Café con leche|Coffee with milk|Café au lait|قهوة بالحليب",1.5],["Café solo|Black coffee|Café noir|قهوة سادة",1.5],["Café expreso|Espresso|Espresso|إسبريسو",1.5],["Té marroquí (vaso grande)|Moroccan tea (large)|Thé marocain (grand)|شاي مغربي (كأس كبير)",1.5],["Zumo de naranja natural|Fresh orange juice|Jus d'orange frais|عصير برتقال طبيعي",null],["Refresco 0,33 L (Coca-Cola, Fanta)|Soft drink 0.33 L|Soda 0,33 L|مشروب غازي 0.33 ل",2],["Refresco 2 L|Soft drink 2 L|Soda 2 L|مشروب غازي 2 ل",2.5],["Red Bull|Red Bull|Red Bull|ريد بول",2.5],["Bebida Máster|Máster drink|Boisson Máster|مشروب ماستر",2.5],["Zumo de botella|Bottled juice|Jus en bouteille|عصير معبأ",2],["Agua pequeña|Small water|Petite eau|ماء صغير",1],["Agua grande|Large water|Grande eau|ماء كبير",1.5],["Mil-feuille|Mille-feuille|Mille-feuille|ميل فاي",1.5],["Dulce de Marruecos (1 pieza)|Moroccan sweet (1 pc)|Douceur marocaine (1 pc)|حلوى مغربية (قطعة)",1]]};
+const CATS=Object.keys(M);
+let lang="es",cat="fri";
+const t=k=>(L[lang][k]??L.es[k]);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const eur=n=>new Intl.NumberFormat(lang==="ar"?"ar-EG-u-nu-latn":lang,{style:"currency",currency:"EUR"}).format(n);
+const li=()=>["es","en","fr","ar"].indexOf(lang);
+function renderMenu(){
+ $("#tabs").innerHTML=CATS.map(c=>`<button class="tab" role="tab" aria-selected="${c===cat}" data-c="${c}">${esc(t("c_"+c))}</button>`).join("");
+ const n=$("#note");n.textContent=t("nt_"+cat)||"";n.hidden=!L.es["nt_"+cat];
+ $("#items").innerHTML=M[cat].map(([nm,p])=>`<div class="item"><b>${esc(nm.split("|")[li()])}</b><span class="price">${p==null?esc(t("consult")):eur(p)}</span></div>`).join("");
+}
+function renderFaq(){$("#faqs").innerHTML=t("q").map(([a,b])=>`<details><summary>${esc(a)}</summary><p>${esc(b)}</p></details>`).join("")}
+function renderPax(){const s=$("select[name=p]");s.innerHTML=Array.from({length:12},(_,i)=>`<option>${i+1}</option>`).join("")+"<option>12+</option>";s.value="2"}
+function renderGal(){
+ /* Pega aquí tus enlaces de imgur: {t:"img",u:"https://i.imgur.com/XXXX.jpg",a:"descripción"} o {t:"vid",u:"https://i.imgur.com/XXXX.mp4"} */
+ const G=GAL.map((u,n)=>({t:"img",u,a:"Al Pajes Árabe · "+(n+1)}));
+ $("#gal").innerHTML=getCk()?.m?"":`<figure class="gph vph"><p>${esc(t("gal_ph"))}</p><button class="btn" data-ck="media">${esc(t("gal_go"))}</button></figure>`;
+ (getCk()?.m?G:[]).forEach((g,i)=>{const f=document.createElement("figure");let e;
+  if(g.t==="vid"){e=document.createElement("video");e.controls=true;e.preload="none";e.playsInline=true;e.muted=true}else{e=document.createElement("img");e.loading="lazy";e.decoding="async";e.alt=g.a||"Al Pajes Árabe"}
+  e.src=g.u;const bt=document.createElement("button");bt.type="button";bt.setAttribute("aria-label",g.a||"");bt.append(e);bt.onclick=()=>{lbShow(i);$("#lb").showModal()};f.append(bt);$("#gal").append(f)});
+}
+function applyLang(l){
+ lang=L[l]?l:"es";ST.set("lang",lang);
+ document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ $$("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+ renderMenu();renderFaq();renderGal();renderPax();renderSettings();
+}
+/* ---- ajustes: idioma, tema, paleta ---- */
+const PALS={gold:"#e0a526",ruby:"#d63a50",saffron:"#f08a1c",turq:"#1fb5aa",royal:"#8b6cf0"};
+function setTheme(v){const r=document.documentElement;v==="auto"?r.removeAttribute("data-theme"):r.setAttribute("data-theme",v);ST.set("theme",v);renderSettings()}
+let palTimer=null;
+function setPal(v){const r=document.documentElement,PK=Object.keys(PALS),paint=k=>k==="gold"?r.removeAttribute("data-pal"):r.setAttribute("data-pal",k);
+ ST.set("pal2",v);clearInterval(palTimer);
+ if(v==="auto"){let i=Math.max(0,PK.indexOf(r.getAttribute("data-pal")||"gold"));paint(PK[i]);palTimer=setInterval(()=>{i=(i+1)%PK.length;paint(PK[i])},15000)}else paint(v);
+ renderSettings()}
+function renderSettings(){
+ const th=ST.get("theme")||"auto",pl=ST.get("pal2")||"auto";
+ $("#langs").innerHTML=Object.entries(NAMES).map(([k,v])=>`<button class="chip" aria-pressed="${k===lang}" data-l="${k}">${v}</button>`).join("");
+ $("#themes").innerHTML=["auto","dark","light"].map(k=>`<button class="chip" aria-pressed="${k===th}" data-th="${k}">${esc(t("t_"+k))}</button>`).join("");
+ $("#pals").innerHTML=`<button class="chip" aria-pressed="${pl==="auto"}" data-p="auto">🎨 Auto · 15s</button>`+Object.entries(PALS).map(([k,v])=>`<button class="sw" style="background:${v}" aria-label="${k}" aria-pressed="${k===pl}" data-p="${k}"></button>`).join("");
+}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.ck){ckAct(b.dataset.ck)}
+ else if(b.dataset.g){lg=+b.dataset.g;renderLegal()}
+ else if(b.dataset.c){cat=b.dataset.c;renderMenu()}
+ else if(b.dataset.l)applyLang(b.dataset.l);
+ else if(b.dataset.th)setTheme(b.dataset.th);
+ else if(b.dataset.p)setPal(b.dataset.p);
+ else if(b.dataset.open){const d=$("#"+b.dataset.open);if(!d.open)d.showModal()}
+ else if("close" in b.dataset)b.closest("dialog").close();
+});
+$$("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d)d.close()}));
+/* ---- formulario: saneamiento + envío a WhatsApp ---- */
+const clean=v=>String(v||"").replace(/[\u0000-\u001f<>`{}\\]/g," ").replace(/\s+/g," ").trim().slice(0,200);
+const dateIn=$("input[name=d]");dateIn.min=new Date().toISOString().slice(0,10);
+dateIn.addEventListener("change",()=>{$("#hint").textContent=new Date(dateIn.value+"T12:00").getDay()===5?"🍽️ "+t("fri"):""});
+$("#f").addEventListener("submit",e=>{
+ e.preventDefault();const f=e.target,v=n=>clean(f.elements[n].value);
+ const tel=v("t").replace(/[^\d+ ]/g,"");
+ if(!v("n")||tel.replace(/\D/g,"").length<7||!v("d")||!v("h")||!f.elements.c.checked){$("#hint").textContent="⚠️ "+t("err");return}
+ const msg=`Reserva / Reservation – Al Pajes Árabe\n${v("n")}\nTel: ${tel}\n${v("d")} ${v("h")}\n${v("p")} pax${v("m")?"\n"+v("m"):""}`;
+ const a=document.createElement("a");a.href="https://wa.me/34634071847?text="+encodeURIComponent(msg);a.target="_blank";a.rel="noopener noreferrer";document.body.append(a);a.click();a.remove();
+ f.reset();$("#res").close();
+});
+/* ---- scroll: reveal + botón subir ---- */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.08});
+$$(".rv").forEach(e=>io.observe(e));
+const up=$("#up");addEventListener("scroll",()=>{up.style.display=scrollY>600?"grid":"none"},{passive:true});
+up.addEventListener("click",()=>scrollTo({top:0,behavior:"smooth"}));
+const mb=$("#mb"),nv=$("#nv"),shut=()=>{nv.classList.remove("open");mb.setAttribute("aria-expanded","false");mb.textContent="☰"};
+mb.addEventListener("click",()=>{const o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",String(o));mb.textContent=o?"✕":"☰"});
+nv.addEventListener("click",e=>{if(e.target.closest("a"))shut()});
+addEventListener("resize",()=>{if(innerWidth>760)shut()});
+const vd=$("#vid");
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){vd.removeAttribute("autoplay");vd.pause();vd.controls=true}
+vd.addEventListener("error",()=>{vd.closest("figure").hidden=true},{once:true});
+/* ---- reseñas ---- */
+Object.assign(L.es,{n_rev:"Opiniones",rev_lead:"Lo que dicen nuestros clientes.",rev_all:"Ver todas en Google",rev_n:"26 reseñas en Google",rev_note:"Reseñas publicadas por clientes en Google y MapQuest, en su idioma original. Google no las verifica."});
+Object.assign(L.en,{n_rev:"Reviews",rev_lead:"What our customers say.",rev_all:"See all on Google",rev_n:"26 Google reviews",rev_note:"Reviews posted by customers on Google and MapQuest, in their original language. Google doesn't verify them."});
+Object.assign(L.fr,{n_rev:"Avis",rev_lead:"Ce que disent nos clients.",rev_all:"Voir tout sur Google",rev_n:"26 avis sur Google",rev_note:"Avis publiés par des clients sur Google et MapQuest, dans leur langue d'origine. Google ne les vérifie pas."});
+Object.assign(L.ar,{n_rev:"آراء العملاء",rev_lead:"ماذا يقول عملاؤنا.",rev_all:"شاهد الكل على Google",rev_n:"26 تقييمًا على Google",rev_note:"تقييمات نشرها العملاء على Google وMapQuest بلغتها الأصلية. لا تتحقق Google منها."});
+const RV=[
+["Jamin C.","Google","Excelente trato, muy campechanos y amables. La comida de 10, bien cocinada, y equilibrada en sabor. …","es"],
+["Manu","Google","La ternera con guisantes está increíble y el personal es muy amable. Buenas razones y buenos precios.…","es"],
+["Peter H.","Google","Fantastisch gegeten! De chef presenteerde een schotel van de dag. Rundsvlees met erwten, boontjes en ajuin. Een stevige portie, met lekkere friet…","nl"],
+["Rodrigo O.","Google","Muy amables todos , y atentos a nosotros y la comida Riquísima, el pollo Tajin recomendadicimo …","es"],
+["Ester P.","Google","Muy amables y la comida nos ha gustado. El pollo tajín muy rico.…","es"],
+["MapQuest","MapQuest","Resturantes al pajes Aranjuez. Arabe. Toda la comida halal calidad y sabor delicious. Me encanta N°1...","es"],
+["Omar B.","Google","Super bien…","es"],
+["Soukaina S.","Google","😍😍😍","es"]];
+const AV=["#0f766e","#7c3aed","#c2410c","#1d4ed8","#be185d","#4d7c0f","#b45309","#475569"];
+function renderRev(){
+ $("#rbig").textContent=(4.8).toLocaleString(lang==="ar"?"en":lang);
+ $("#rtrack").innerHTML=RV.map(([n,s,x,l],i)=>`<article class="rc"><div class="rh"><span class="av" style="background:${AV[i%8]}" aria-hidden="true">${esc(n[0])}</span><div><b>${esc(n)}</b><div class="stars" role="img" aria-label="5/5">★★★★★</div></div><span class="src">${esc(s)}</span></div><p lang="${l}" dir="auto">${esc(x)}</p></article>`).join("");
+ $("#rdots").innerHTML=RV.map((_,i)=>`<button class="dot" data-r="${i}" aria-label="${i+1}/${RV.length}"></button>`).join("");
+ updDots();
+}
+const rt=$("#rtrack");
+const stepW=()=>{const c=rt.firstElementChild;return c?c.getBoundingClientRect().width+16:300};
+const rdir=()=>document.documentElement.dir==="rtl"?-1:1;
+function updDots(){const i=Math.min(Math.round(Math.abs(rt.scrollLeft)/stepW()),RV.length-1);$$(".dot").forEach((d,k)=>d.setAttribute("aria-current",String(k===i)))}
+function goR(i){rt.scrollTo({left:rdir()*i*stepW(),behavior:"smooth"})}
+function nextR(f){const a=Math.abs(rt.scrollLeft);if(f>0&&a+rt.clientWidth>=rt.scrollWidth-4)goR(0);else if(f<0&&a<4)goR(RV.length-1);else rt.scrollBy({left:rdir()*f*stepW(),behavior:"smooth"})}
+rt.addEventListener("scroll",updDots,{passive:true});
+$("#rprev").addEventListener("click",()=>nextR(-1));$("#rnext").addEventListener("click",()=>nextR(1));
+document.addEventListener("click",e=>{const d=e.target.closest(".dot");if(d)goR(+d.dataset.r)});
+rt.addEventListener("keydown",e=>{if(e.key==="ArrowRight")nextR(rdir());else if(e.key==="ArrowLeft")nextR(-rdir())});
+let rp=false;
+["mouseenter","focusin","touchstart"].forEach(v=>rt.addEventListener(v,()=>{rp=true},{passive:true}));
+["mouseleave","focusout"].forEach(v=>rt.addEventListener(v,()=>{rp=false}));
+rt.addEventListener("touchend",()=>setTimeout(()=>{rp=false},5000),{passive:true});
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(()=>{if(!rp&&!document.hidden)nextR(1)},6000);
+/* ---- banderas ---- */
+const FLG={es:'<svg viewBox="0 0 3 2"><rect width="3" height="2" fill="#c60b1e"/><rect y=".5" width="3" height="1" fill="#ffc400"/></svg>',en:'<svg viewBox="0 0 60 30"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#c8102e" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#c8102e" stroke-width="6"/></svg>',fr:'<svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055a4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ef4135"/></svg>',ar:'<svg viewBox="0 0 3 2"><rect width="3" height="2" fill="#c1272d"/><path d="M1.5 .55L1.765 1.364 1.072 .861 1.928 .861 1.235 1.364Z" fill="none" stroke="#006233" stroke-width=".07"/></svg>'};
+function renderFlags(){$("#flags").innerHTML=Object.keys(FLG).map(k=>`<button class="fl" data-l="${k}" aria-pressed="${k===lang}" aria-label="${NAMES[k]}" title="${NAMES[k]}">${FLG[k]}</button>`).join("")}
+/* ---- asistente chat ---- */
+Object.assign(L.es,{ai_t:"Asistente Al Pajes",ai_s:"Asistente virtual · en línea",ai_ph:"Escribe tu pregunta…",ai_wa:"Hablar por WhatsApp",ai_tip:"¿Dudas? Pregúntame 👋"});
+Object.assign(L.en,{ai_t:"Al Pajes assistant",ai_s:"Virtual assistant · online",ai_ph:"Type your question…",ai_wa:"Chat on WhatsApp",ai_tip:"Questions? Ask me 👋"});
+Object.assign(L.fr,{ai_t:"Assistant Al Pajes",ai_s:"Assistant virtuel · en ligne",ai_ph:"Écrivez votre question…",ai_wa:"Parler sur WhatsApp",ai_tip:"Une question ? Demandez-moi 👋"});
+Object.assign(L.ar,{ai_t:"مساعد الباخيس",ai_s:"مساعد افتراضي · متصل",ai_ph:"اكتب سؤالك…",ai_wa:"تحدث عبر واتساب",ai_tip:"عندك سؤال؟ اسألني 👋"});
+const CH={es:["Carta y precios","¿Hay cuscús?","¿Dónde estáis?","Reservar"],en:["Menu & prices","Is there couscous?","Where are you?","Book a table"],fr:["Carte et prix","Y a-t-il du couscous ?","Quelle est votre adresse ?","Réserver"],ar:["القائمة والأسعار","هل يوجد كسكس؟","أين تقعون؟","حجز طاولة"]};
+const KB=[
+{k:["hola","buenas","hello","bonjour","salut","salam","سلام","مرحبا","اهلا"],a:["¡Hola! Soy el asistente de Al Pajes Árabe. Pregúntame por la carta, precios, cuscús, ubicación o reservas.","Hi! I'm the Al Pajes Árabe assistant. Ask me about the menu, prices, couscous, location or bookings.","Bonjour ! Je suis l'assistant d'Al Pajes Árabe. Posez-moi vos questions sur la carte, les prix, le couscous, l'adresse ou les réservations.","مرحبًا! أنا مساعد مطعم الباخيس العربي. اسألني عن القائمة والأسعار والكسكس والموقع والحجز."]},
+{k:["halal","حلال"],a:["Sí, toda nuestra cocina es 100% halal.","Yes, all our cooking is 100% halal.","Oui, toute notre cuisine est 100% halal.","نعم، كل مطبخنا حلال 100%."]},
+{k:["cuscus","couscous","كسكس"],act:"menu",a:["El cuscús se sirve solo los viernes: verduras, pollo o ternera a 10 €. El cuscús familiar se consulta.","Couscous is served on Fridays only: vegetable, chicken or veal at €10. Family couscous on request.","Le couscous est servi le vendredi uniquement : légumes, poulet ou veau à 10 €. Couscous familial sur demande.","الكسكس يوم الجمعة فقط: خضار أو دجاج أو لحم عجل بـ 10 €. الكسكس العائلي عند الطلب."]},
+{k:["tajin","tajine","tagine","طاجين"],act:"menu",a:["Tenemos tajín de pollo royale (7,50 €) y tajín de ternera (12 €, con patatas fritas, pan, bebida 0,33 L y salsas).","We have royale chicken tagine (€7.50) and veal tagine (€12, with fries, bread, a 0.33 L drink and sauces).","Nous proposons le tajine royal au poulet (7,50 €) et le tajine de veau (12 €, avec frites, pain, boisson 0,33 L et sauces).","لدينا طاجين الدجاج رويال (7.50 €) وطاجين لحم العجل (12 €، مع بطاطس وخبز ومشروب 0.33 ل وصلصات)."]},
+{k:["pollo","poulet","chicken","دجاج"],act:"menu",a:["Pollo: filete 8 €, 1 persona 8,50 €, 2 personas 17 €, 4 personas se consulta. También pollo asado entero familiar 18 € y menú de bocadillo de pollo a la plancha 8 €.","Chicken: fillet €8, 1 person €8.50, 2 people €17, 4 people on request. Also whole family roast chicken €18 and a grilled chicken sandwich menu €8.","Poulet : filet 8 €, 1 pers. 8,50 €, 2 pers. 17 €, 4 pers. sur demande. Aussi poulet rôti familial 18 € et menu sandwich poulet plancha 8 €.","دجاج: شرائح 8 €، شخص واحد 8.50 €، شخصان 17 €، 4 أشخاص عند الطلب. وأيضًا دجاج مشوي عائلي 18 € ووجبة ساندويتش دجاج مشوي 8 €."]},
+{k:["combinado","plancha","combo","assiette"],act:"menu",a:["Platos a la plancha 10 € (pollo, gambas, hígado, ternera o mixto), con ensalada, patatas fritas, pan, bebida y salsas.","Grilled plates €10 (chicken, prawns, liver, veal or mixed), with salad, fries, bread, drink and sauces.","Assiettes à la plancha 10 € (poulet, crevettes, foie, veau ou mixte), avec salade, frites, pain, boisson et sauces.","أطباق مشوية 10 € (دجاج، جمبري، كبدة، لحم عجل أو مشكل) مع سلطة وبطاطس وخبز ومشروب وصلصات."]},
+{k:["bocadillo","bocata","sandwich","ساندويتش"],act:"menu",a:["Bocadillos a la plancha a 6 € (pollo, carne picada, mixto, ternera, hígados o gambas).","Grilled sandwiches €6 (chicken, minced meat, mixed, veal, liver or prawns).","Sandwichs à la plancha 6 € (poulet, viande hachée, mixte, veau, foie ou crevettes).","ساندويتشات مشوية بـ 6 € (دجاج، لحم مفروم، مشكل، لحم عجل، كبدة أو جمبري)."]},
+{k:["desayuno","breakfast","petit dej","فطور"],act:"menu",a:["Desayuno marroquí: huevos fritos, queso y mortadela 4,50 €; pan de maíz con queso y aceite 3,50 €. Con café con leche o té marroquí grande.","Moroccan breakfast: fried eggs, cheese & mortadella €4.50; corn bread with cheese & oil €3.50. With coffee with milk or large Moroccan tea.","Petit-déjeuner marocain : œufs frits, fromage et mortadelle 4,50 € ; pain de maïs, fromage et huile 3,50 €. Avec café au lait ou grand thé marocain.","فطور مغربي: بيض مقلي وجبن ومرتديلا 4.50 €؛ خبز الذرة بالجبن والزيت 3.50 €. مع قهوة بالحليب أو شاي مغربي كبير."]},
+{k:["bebida","cafe","coffee","drink","boisson","شاي","قهوة","coca","fanta","agua","water","zumo","juice","red bull","marroqui","marocain"],act:"menu",a:["Café y té marroquí 1,50 €; refrescos 0,33 L 2 € y 2 L 2,50 €; Red Bull 2,50 €; agua 1 € (pequeña) o 1,50 € (grande); zumo de botella 2 €.","Coffee and Moroccan tea €1.50; soft drinks 0.33 L €2 and 2 L €2.50; Red Bull €2.50; water €1 (small) or €1.50 (large); bottled juice €2.","Café et thé marocain 1,50 € ; sodas 0,33 L 2 € et 2 L 2,50 € ; Red Bull 2,50 € ; eau 1 € (petite) ou 1,50 € (grande) ; jus en bouteille 2 €.","قهوة وشاي مغربي 1.50 €؛ مشروبات غازية 0.33 ل بـ 2 € و2 ل بـ 2.50 €؛ ريد بول 2.50 €؛ ماء 1 € (صغير) أو 1.50 € (كبير)؛ عصير معبأ 2 €."]},
+{k:["dulce","postre","bizcocho","harcha","rgaif","bograir","baghrir","sweet","dessert","douceur","حلويات","حلوى","mil feuille"],act:"menu",a:["Pan de la casa, bograir, dulces típicos, rgaif y harcha a 1,50 €; bizcocho casero 1 € y mil-feuille 1,50 €.","House bread, baghrir, typical sweets, rghaif and harcha €1.50; homemade sponge cake €1 and mille-feuille €1.50.","Pain maison, baghrir, douceurs, rghaïf et harcha 1,50 € ; gâteau maison 1 € et mille-feuille 1,50 €.","خبز البيت وبغرير وحلويات ورغايف وحرشة بـ 1.50 €؛ كيك بيتي 1 € وميل فاي 1.50 €."]},
+{k:["batido","smoothie","عصير"],act:"menu",a:["Batido grande con frutos secos y leche: 4 €.","Large smoothie with nuts and milk: €4.","Grand smoothie aux fruits secs et au lait : 4 €.","عصير مخفوق كبير بالمكسرات والحليب: 4 €."]},
+{k:["carta","menu","precio","cuanto","price","prices","prix","carte","how much","combien","قائمة","سعر","اسعار","كم"],act:"menu",a:["Cuscús (viernes) 10 €, platos a la plancha 10 €, tajín de ternera 12 €, pollo asado familiar 18 €, bocadillos 6 € y desayunos desde 3,50 €. Pulsa para ver la carta completa.","Couscous (Fridays) €10, grilled plates €10, veal tagine €12, family roast chicken €18, sandwiches €6 and breakfasts from €3.50. Tap to see the full menu.","Couscous (vendredi) 10 €, assiettes plancha 10 €, tajine de veau 12 €, poulet rôti familial 18 €, sandwichs 6 € et petits-déjeuners dès 3,50 €. Voir la carte complète.","كسكس (الجمعة) 10 €، أطباق مشوية 10 €، طاجين لحم العجل 12 €، دجاج مشوي عائلي 18 €، ساندويتشات 6 € وفطور من 3.50 €. اضغط لرؤية القائمة كاملة."]},
+{k:["reserva","reservar","mesa","book","booking","table","reserver","reservation","حجز","طاولة"],act:"res",a:["¡Claro! Pulsa el botón para abrir el formulario de reserva; se envía por WhatsApp.","Sure! Tap the button to open the booking form; it's sent via WhatsApp.","Bien sûr ! Appuyez sur le bouton pour ouvrir le formulaire ; il s'envoie par WhatsApp.","بالتأكيد! اضغط الزر لفتح نموذج الحجز؛ يُرسل عبر واتساب."]},
+{k:["donde","direccion","ubicacion","address","where","adresse","mapa","map","llegar","اين","عنوان","موقع"],act:"map",a:["Estamos en Calle Alpajés, 52, 28300 Aranjuez (Madrid).","We're at Calle Alpajés 52, 28300 Aranjuez (Madrid).","Nous sommes au 52 Calle Alpajés, 28300 Aranjuez (Madrid).","نحن في Calle Alpajés 52، 28300 أرانخويث (مدريد)."]},
+{k:["telefono","llamar","phone","call","numero","whatsapp","wasap","telephone","appeler","هاتف","رقم","اتصال"],act:"wa",a:["Puedes llamarnos o escribirnos por WhatsApp al +34 634 07 18 47.","You can call or WhatsApp us at +34 634 07 18 47.","Appelez-nous ou écrivez-nous sur WhatsApp au +34 634 07 18 47.","يمكنك الاتصال بنا أو مراسلتنا عبر واتساب على 634 07 18 47 34+."]},
+{k:["horario","hora","abierto","abren","cierran","cierra","abre","hours","open","opening","horaires","ouvert","مفتوح","مواعيد","ساعات"],act:"wa",a:["No tengo el horario publicado aquí. Pregúntalo por WhatsApp y te responden enseguida.","I don't have the opening hours published here. Ask on WhatsApp and the team will reply.","Je n'ai pas les horaires ici. Demandez sur WhatsApp, l'équipe vous répondra.","ليس لدي مواعيد العمل هنا. اسأل عبر واتساب وسيرد عليك الفريق."]},
+{k:["domicilio","envio","llevar","takeaway","delivery","livraison","emporter","pedido","pedir","توصيل","طلب"],act:"wa",a:["No tengo información de pedidos a domicilio o para llevar. Pregúntalo por WhatsApp.","I don't have info on delivery or takeaway. Ask us on WhatsApp.","Je n'ai pas d'info sur la livraison ou la vente à emporter. Demandez-nous sur WhatsApp.","ليس لدي معلومات عن التوصيل أو الطلبات الخارجية. اسألنا عبر واتساب."]},
+{k:["alergia","alergeno","alergico","gluten","allergen","allergy","allergie","vegano","vegetariano","vegetarian","vegan","celiaco","حساسية"],act:"wa",a:["Para alergias o dietas especiales, díselo al personal o escríbenos por WhatsApp antes de pedir y te informamos de los ingredientes.","For allergies or special diets, tell our staff or message us on WhatsApp before ordering so we can tell you the ingredients.","Pour les allergies ou régimes spéciaux, dites-le à notre équipe ou écrivez-nous sur WhatsApp avant de commander.","للحساسية أو الأنظمة الخاصة، أخبر الموظفين أو راسلنا عبر واتساب قبل الطلب لنخبرك بالمكونات."]},
+{k:["gracias","thanks","thank","merci","شكرا"],a:["¡A ti! Si necesitas algo más, aquí estoy.","You're welcome! I'm here if you need anything else.","Avec plaisir ! Je reste là si besoin.","عفوًا! أنا هنا إن احتجت أي شيء آخر."]}];
+const FB={act:"wa",a:["No tengo esa información. Te paso con el equipo por WhatsApp para que te respondan.","I don't have that information. I'll pass you to the team on WhatsApp.","Je n'ai pas cette information. Je vous passe l'équipe sur WhatsApp.","ليس لدي هذه المعلومة. سأحوّلك إلى الفريق عبر واتساب."]};
+const norm=s=>String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f\u064b-\u065f\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/[^\p{L}\p{N}]+/gu," ").trim();
+KB.forEach(i=>{i.k=i.k.map(norm)});
+const hit=(s,w,k)=>/[\u0600-\u06ff]/.test(k)?s.includes(k):k.length<=3?w.includes(k):s.includes(k);
+const waUrl=q=>"https://wa.me/34634071847"+(q?"?text="+encodeURIComponent(q):"");
+const aip=$("#aip"),aim=$("#aim");let aiInit=false;
+function aiAdd(x,w){const d=document.createElement("div");d.className="m "+w;d.dir="auto";d.textContent=x;aim.append(d);aim.scrollTop=aim.scrollHeight;return d}
+function aiBtn(kind,q){
+ let e;
+ if(kind==="res"){e=document.createElement("button");e.className="btn";e.dataset.open="res";e.textContent="📅 "+t("reserve");e.addEventListener("click",aiClose)}
+ else{e=document.createElement("a");e.className="btn o";
+  if(kind==="menu"){e.href="#carta";e.textContent="🍽️ "+t("seemenu");e.addEventListener("click",aiClose)}
+  else{e.target="_blank";e.rel="noopener noreferrer";
+   if(kind==="map"){e.href="https://www.google.com/maps/search/?api=1&query=Calle+Alpaj%C3%A9s+52+Aranjuez";e.textContent="🗺️ "+t("map")}
+   else{e.href=waUrl(q);e.textContent="💬 "+t("ai_wa")}}}
+ const w=document.createElement("div");w.className="m a2";w.append(e);aim.append(w);aim.scrollTop=aim.scrollHeight;
+}
+function ask(raw){
+ const q=clean(raw);if(!q)return;aiAdd(q,"u");const ty=aiAdd("…","a typing");
+ setTimeout(()=>{ty.remove();const s=norm(q),w=s.split(" ");let b=null,bs=0;
+  KB.forEach(i=>{const c=i.k.filter(k=>hit(s,w,k)).length;if(c>bs){bs=c;b=i}});
+  const r=b||FB;aiAdd(r.a[li()],"a");if(r.act)aiBtn(r.act,q)},450);
+}
+function aiOpen(){aip.hidden=false;$("#aib").setAttribute("aria-expanded","true");$("#tip").hidden=true;if(!aiInit){aiInit=true;aiAdd(KB[0].a[li()],"a")}$("#aiq").focus()}
+function aiClose(){aip.hidden=true;$("#aib").setAttribute("aria-expanded","false")}
+function renderAi(){const i=$("#aiq");i.placeholder=t("ai_ph");i.setAttribute("aria-label",t("ai_ph"));$("#aiwa").textContent="💬 "+t("ai_wa");
+ $("#aic").innerHTML=CH[lang].map(c=>`<button type="button" class="chip" data-aq="${esc(c)}">${esc(c)}</button>`).join("")}
+$("#aib").addEventListener("click",()=>aip.hidden?aiOpen():aiClose());
+$("#aix").addEventListener("click",aiClose);
+aip.addEventListener("keydown",e=>{if(e.key==="Escape")aiClose()});
+$("#aif").addEventListener("submit",e=>{e.preventDefault();const i=$("#aiq");ask(i.value);i.value=""});
+document.addEventListener("click",e=>{const c=e.target.closest("[data-aq]");if(c)ask(c.dataset.aq)});
+$$(".alg").forEach(i=>{i.onload=()=>{i.hidden=false;i.previousElementSibling.hidden=true};i.onerror=()=>{i.hidden=true;i.previousElementSibling.hidden=false}});
+setTimeout(()=>{if(aip.hidden){$("#tip").hidden=false;setTimeout(()=>{$("#tip").hidden=true},9000)}},5000);
+/* ---- galería ---- */
+const GAL=["kRJtFuF","Uc9KX0F","HVbmUUB","AgcC3YT","RZhZQtX","ZSZkElr","iqIi4Kx","HWsVwjL","ilEQOiM"].map(i=>"https://i.imgur.com/"+i+".jpeg");
+Object.assign(L.es,{gal_lead:"Nuestros platos y nuestro local.",gal_ph:"Las fotos se alojan en un servidor externo y solo se cargan con tu permiso.",gal_go:"Ver fotos"});
+Object.assign(L.en,{gal_lead:"Our dishes and our restaurant.",gal_ph:"Photos are hosted on an external server and load only with your permission.",gal_go:"View photos"});
+Object.assign(L.fr,{gal_lead:"Nos plats et notre restaurant.",gal_ph:"Les photos sont hébergées sur un serveur externe et ne se chargent qu'avec votre accord.",gal_go:"Voir les photos"});
+Object.assign(L.ar,{gal_lead:"أطباقنا ومطعمنا.",gal_ph:"الصور مستضافة على خادم خارجي ولا تُحمَّل إلا بإذنك.",gal_go:"عرض الصور"});
+let gi=0;
+function lbShow(i){gi=(i+GAL.length)%GAL.length;$("#lbi").src=GAL[gi];$("#lbi").alt="Al Pajes Árabe · "+(gi+1);$("#lbc").textContent=(gi+1)+" / "+GAL.length}
+$("#lbp").addEventListener("click",()=>lbShow(gi-1));$("#lbx").addEventListener("click",()=>lbShow(gi+1));
+$("#lb").addEventListener("keydown",e=>{const d=document.documentElement.dir==="rtl"?-1:1;if(e.key==="ArrowRight")lbShow(gi+d);else if(e.key==="ArrowLeft")lbShow(gi-d)});
+$("#lb").addEventListener("close",()=>{$("#lbi").removeAttribute("src")});
+Object.assign(L.es,{hero_top:"Restaurante Al Pajes Árabe Aranjuez Halal"});Object.assign(L.en,{hero_top:"Al Pajes Árabe Restaurant Aranjuez Halal"});Object.assign(L.fr,{hero_top:"Restaurant Al Pajes Árabe Aranjuez Halal"});Object.assign(L.ar,{hero_top:"مطعم الباخيس العربي أرانخويث حلال"});
+/* ---- legal ---- */
+const LEGAL={titular:"",nif:"",email:""}; /* completa aquí el nombre del titular, NIF y email */
+const LT={es:["Aviso legal","Privacidad","Redes sociales","Imagen y copyright","Cookies"],en:["Legal notice","Privacy","Social media","Image & copyright","Cookies"],fr:["Mentions légales","Confidentialité","Réseaux sociaux","Image et droits d'auteur","Cookies"],ar:["إشعار قانوني","الخصوصية","وسائل التواصل","الصورة وحقوق النشر","ملفات الارتباط"]};
+const LN={es:"Texto legal vinculante en español.",en:"The binding legal text is in Spanish.",fr:"Le texte juridique faisant foi est en espagnol.",ar:"النص القانوني الملزم هو النص الإسباني."};
+Object.assign(L.es,{n_legal:"Política de cookies"});Object.assign(L.en,{n_legal:"Cookie policy"});Object.assign(L.fr,{n_legal:"Politique de cookies"});Object.assign(L.ar,{n_legal:"سياسة ملفات الارتباط"});
+let lg=4;
+const rw=(k,v)=>v?`<li><b>${k}:</b> ${esc(v)}</li>`:"";
+const contact=()=>LEGAL.email?esc(LEGAL.email):"+34 634 07 18 47 (teléfono/WhatsApp)";
+const LB=[
+`<h4>Titular del sitio</h4><ul>${rw("Titular",LEGAL.titular||"Restaurante Al Pajes Árabe")}${rw("NIF/CIF",LEGAL.nif)}<li><b>Domicilio:</b> Calle Alpajés, 52, 28300 Aranjuez (Madrid)</li><li><b>Contacto:</b> ${contact()}</li></ul>
+<h4>Objeto</h4><p>Este sitio informa sobre la carta, los servicios y la ubicación del restaurante y permite solicitar reservas por WhatsApp.</p>
+<h4>Condiciones de uso</h4><p>El acceso es gratuito. El usuario se compromete a usar la web de forma lícita, sin intentar dañarla, saturarla ni acceder a áreas no autorizadas.</p>
+<h4>Precios, carta y alérgenos</h4><p>Los precios se expresan en euros y corresponden a la carta del local, que prevalece ante cualquier diferencia. La información sobre alérgenos (Reglamento UE 1169/2011) se facilita en el local: consulta al personal antes de pedir. Cuscús solo los viernes; cuscús familiar y pollo para 4 personas, bajo consulta.</p>
+<h4>Responsabilidad</h4><p>Procuramos que la información sea exacta y actual, pero puede haber errores o cambios. No respondemos de enlaces a terceros ni de la disponibilidad ininterrumpida de la web.</p>
+<h4>Ley aplicable</h4><p>Legislación española (Ley 34/2002, LSSI-CE). Los consumidores pueden acudir a los tribunales de su domicilio y a la plataforma europea de resolución de litigios en línea: <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer">ec.europa.eu/consumers/odr</a>.</p>`,
+`<h4>Responsable</h4><p>${esc(LEGAL.titular||"Restaurante Al Pajes Árabe")}, Calle Alpajés 52, 28300 Aranjuez. Contacto: ${contact()}.</p>
+<h4>Finalidad y base jurídica</h4><p>Gestionar tu solicitud de reserva y responderte (art. 6.1.a RGPD, consentimiento, y 6.1.b, medidas precontractuales). No hacemos perfiles ni decisiones automatizadas ni envío de publicidad.</p>
+<h4>Datos tratados</h4><p>Nombre, teléfono, fecha, hora, nº de personas y comentarios que escribas en el formulario. Evita incluir datos sensibles (salud, religión); para alergias, indícalas solo si es necesario.</p>
+<h4>Cómo funciona</h4><p>Esta web no almacena el formulario en ningún servidor: al enviarlo se abre WhatsApp con el mensaje redactado y tú decides si lo envías. A partir de ahí, WhatsApp (Meta) trata los datos según su propia política y puede implicar transferencias internacionales amparadas en sus garantías.</p>
+<h4>Conservación</h4><p>El tiempo necesario para gestionar la reserva y, después, bloqueados durante los plazos legales de prescripción.</p>
+<h4>Tus derechos</h4><p>Acceso, rectificación, supresión, oposición, limitación, portabilidad y retirada del consentimiento, escribiéndonos al contacto indicado. Puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">aepd.es</a>).</p>
+<h4>Menores</h4><p>Los menores de 14 años necesitan el consentimiento de sus padres o tutores para usar el formulario.</p>`,
+`<h4>Perfiles oficiales</h4><p>Nuestros perfiles oficiales en redes (Facebook, Instagram, TikTok, WhatsApp u otras) son los únicos canales que enlazamos desde esta web. No pedimos pagos, contraseñas ni datos bancarios por mensaje directo: si lo ves, es una suplantación; ignóralo y avísanos.</p>
+<h4>Tus datos en las plataformas</h4><p>Al seguirnos, comentar o escribirnos, cada plataforma trata tus datos como responsable propio según sus condiciones y su política de privacidad. Nosotros solo vemos lo que tú publicas o nos envías, más estadísticas agregadas, y lo usamos para responderte.</p>
+<h4>Normas de comunidad</h4><ul><li>Respeto: no se toleran insultos, odio, acoso, discriminación ni amenazas.</li><li>Sin spam, publicidad ajena, enlaces engañosos o contenido ilegal.</li><li>No publiques datos personales de terceros ni fotos de menores sin permiso.</li><li>Podemos ocultar o eliminar comentarios y bloquear cuentas que incumplan estas normas.</li></ul>
+<h4>Información, ofertas y sorteos</h4><p>Lo publicado en redes es informativo; ante cualquier diferencia prevalecen la carta y los precios del local. Las promociones o sorteos tendrán sus propias bases publicadas y no están patrocinados ni gestionados por ninguna plataforma.</p>
+<h4>Reservas y atención al cliente</h4><p>Para reservar usa el formulario de la web o WhatsApp. Responderemos en horario de atención y no garantizamos respuesta inmediata por mensajes en redes.</p>
+<h4>Denunciar contenido ilegal</h4><p>Si detectas contenido ilícito o que vulnere tus derechos en nuestros perfiles o web, comunícalo a ${contact()} indicando dónde está, por qué es ilegal y tus datos; lo revisaremos con diligencia (Reglamento UE 2022/2065).</p>`,
+`<h4>Derecho a la propia imagen</h4><p>No publicamos fotos o vídeos en los que aparezcan clientes identificables sin su consentimiento (LO 1/1982). Si apareces en una publicación y quieres que se retire, escríbenos y la eliminaremos con prontitud. Los menores solo aparecerán con autorización de sus tutores.</p>
+<h4>Propiedad intelectual</h4><p>Textos, diseño, logotipo, carta, fotografías y vídeos de esta web y de nuestros perfiles pertenecen al titular o se usan con licencia. Se prohibe copiarlos, modificarlos o usarlos comercialmente sin autorización escrita.</p>
+<h4>Compartir en redes</h4><p>Puedes compartir nuestras publicaciones con los botones de cada plataforma, sin alterarlas y citando la fuente. Si nos etiquetas o nos mencionas, podemos reposter tu contenido solo con tu permiso.</p>
+<h4>Contenido de terceros y marcas</h4><p>Nombres y logotipos de marcas (p. ej. Coca-Cola, Fanta, Red Bull, WhatsApp) pertenecen a sus titulares y se mencionan solo para identificar productos o servicios.</p>
+<h4>Avisar de una infracción</h4><p>Si crees que usamos una obra tuya sin permiso, envía a ${contact()} la obra, dónde aparece y tu titularidad; la retiraremos si procede.</p>`,
+`<h4>Sin cookies de seguimiento</h4><p>Esta web no usa cookies de analítica, publicidad ni perfilado, por lo que no necesita banner de consentimiento.</p>
+<h4>Almacenamiento técnico</h4><p>Solo guardamos en tu navegador tus preferencias de idioma, tema y color para que la web funcione como la dejaste (exento de consentimiento, art. 22.2 LSSI). Puedes borrarlo desde los ajustes del navegador.</p>
+<h4>Servicios de terceros</h4><p>Al reproducir el vídeo (alojado en Imgur), abrir WhatsApp o Google Maps, esos servicios pueden registrar tu IP y usar sus propias cookies según sus políticas.</p>`];
+function renderLegal(){
+ $("#ltabs").innerHTML=LT[lang].map((x,i)=>`<button class="tab" role="tab" aria-selected="${i===lg}" data-g="${i}">${esc(x)}</button>`).join("");
+ $("#lbody").innerHTML=`<p class="note">${esc(LN[lang])}</p><div lang="es" dir="ltr">${LB[lg]}</div>`;
+}
+/* ---- cookies 2027 ---- */
+const CKV="2027.1",CKMS=365*864e5;
+const CKL={
+es:{ck_t:"Cookies y privacidad",ck_b:"Usamos solo almacenamiento técnico para recordar tu idioma, tema y color. El vídeo de portada se aloja en un servidor externo (tercero) y solo se carga si lo aceptas. Puedes cambiar tu elección cuando quieras.",ck_a:"Aceptar todo",ck_r:"Rechazar todo",ck_c:"Configurar",ck_s:"Guardar selección",ck_n:"Necesarias",ck_nd:"Idioma, tema, color y tu elección de cookies. Siempre activas; no identifican a nadie.",ck_m:"Contenido externo",ck_md:"Vídeo y fotos alojados en un servidor externo, que puede registrar tu IP y usar sus propias cookies.",ck_vph:"El vídeo se aloja en un servidor externo y solo se carga con tu permiso.",ck_vgo:"Ver vídeo"},
+en:{ck_t:"Cookies & privacy",ck_b:"We only use technical storage to remember your language, theme and colour. The cover video is hosted on an external server (third party) and loads only if you accept. You can change your choice at any time.",ck_a:"Accept all",ck_r:"Reject all",ck_c:"Settings",ck_s:"Save selection",ck_n:"Necessary",ck_nd:"Language, theme, colour and your cookie choice. Always on; they identify no one.",ck_m:"External content",ck_md:"Video and photos hosted on an external server, which may log your IP and use its own cookies.",ck_vph:"The video is hosted on an external server and loads only with your permission.",ck_vgo:"Watch video"},
+fr:{ck_t:"Cookies et confidentialité",ck_b:"Nous utilisons uniquement un stockage technique pour mémoriser votre langue, thème et couleur. La vidéo d'accueil est hébergée sur un serveur externe (tiers) et ne se charge que si vous acceptez. Vous pouvez modifier votre choix à tout moment.",ck_a:"Tout accepter",ck_r:"Tout refuser",ck_c:"Paramétrer",ck_s:"Enregistrer",ck_n:"Nécessaires",ck_nd:"Langue, thème, couleur et votre choix de cookies. Toujours actifs; ils n'identifient personne.",ck_m:"Contenu externe",ck_md:"Vidéo et photos hébergées sur un serveur externe, qui peut enregistrer votre IP et utiliser ses propres cookies.",ck_vph:"La vidéo est hébergée sur un serveur externe et ne se charge qu'avec votre accord.",ck_vgo:"Voir la vidéo"},
+ar:{ck_t:"ملفات الارتباط والخصوصية",ck_b:"نستخدم فقط تخزينًا تقنيًا لتذكّر لغتك والمظهر واللون. فيديو الواجهة مستضاف على خادم خارجي (طرف ثالث) ولا يُحمَّل إلا بموافقتك. يمكنك تغيير اختيارك في أي وقت.",ck_a:"قبول الكل",ck_r:"رفض الكل",ck_c:"إعدادات",ck_s:"حفظ الاختيار",ck_n:"ضرورية",ck_nd:"اللغة والمظهر واللون واختيارك لملفات الارتباط. مفعّلة دائمًا ولا تعرّف بأحد.",ck_m:"محتوى خارجي",ck_md:"فيديو وصور مستضافة على خادم خارجي. قد تسجّل الجهة المضيفة عنوان IP الخاص بك وتستخدم ملفاتها الخاصة.",ck_vph:"الفيديو مستضاف على خادم خارجي ولا يُحمَّل إلا بإذنك.",ck_vgo:"شاهد الفيديو"}};
+Object.keys(CKL).forEach(k=>Object.assign(L[k],CKL[k]));
+LB[4]=`<h4>Resumen</h4><p>Versión 2027.1 · Última actualización: 5 de diciembre de 2026. Esta web <b>no usa cookies de analítica, publicidad ni perfilado</b>. El único contenido de terceros (vídeo de portada, alojado en un servidor externo) no se carga hasta que lo aceptas.</p>
+<h4>Qué se guarda en tu dispositivo</h4><div style="overflow-x:auto"><table class="ct"><tr><th>Nombre</th><th>Titular</th><th>Finalidad</th><th>Duración</th><th>Tipo</th></tr>
+<tr><td>lang, theme, pal</td><td>Propio (localStorage)</td><td>Recordar idioma, tema y color</td><td>Hasta que lo borres</td><td>Técnica (exenta)</td></tr>
+<tr><td>ck</td><td>Propio (localStorage)</td><td>Guardar tu elección de cookies</td><td>12 meses</td><td>Técnica (exenta)</td></tr>
+<tr><td>Servidor externo de contenido multimedia</td><td>Tercero</td><td>Reproducir el vídeo de portada y fotos; el servidor puede registrar tu IP y usar sus propias cookies</td><td>Según el servidor</td><td>Contenido externo: solo con tu consentimiento</td></tr></table></div>
+<h4>Enlaces salientes</h4><p>WhatsApp y Google Maps son enlaces: no cargan nada de esos servicios hasta que los pulsas.</p>
+<h4>Base legal</h4><p>Las cookies técnicas están exentas (art. 22.2 LSSI). El resto requiere tu consentimiento previo, libre, informado y específico (art. 22.2 LSSI y art. 6.1.a RGPD), conforme a los criterios de la guía de cookies de la AEPD.</p>
+<h4>Tu elección</h4><ul><li>Aceptar y rechazar tienen el mismo peso y esfuerzo; no hay casillas premarcadas.</li><li>No hay «muro de cookies»: puedes usar toda la web sin aceptar.</li><li>Tu elección caduca a los 12 meses o si cambia esta política; entonces te la volveremos a pedir.</li><li>Puedes cambiarla o retirarla cuando quieras: <button class="lk2" data-ck="cfg">🍪 Configurar cookies</button></li></ul>
+<h4>Borrar datos desde el navegador</h4><p>También puedes borrar el almacenamiento y las cookies de este sitio desde los ajustes de tu navegador.</p>
+<h4>Cambios futuros</h4><p>Si añadimos analítica, publicidad u otros terceros, los dejaremos desactivados hasta que los aceptes por categorías y actualizaremos la versión de esta política. Dudas: ${contact()}.</p>`;
+const getCk=()=>{try{const c=JSON.parse(ST.get("ck")||"null");if(c&&c.v===CKV&&Date.now()-c.ts<CKMS)return c}catch(e){}return null};
+function setCk(m){ST.set("ck",JSON.stringify({v:CKV,m:!!m,ts:Date.now()}));applyCk()}
+function applyCk(){
+ const c=getCk(),on=!!(c&&c.m),v=$("#vid");
+ $("#ckb").hidden=!!c;
+ $$(".alg").forEach(i=>{if(on){if(!i.getAttribute("src"))i.src=i.dataset.src}else{i.removeAttribute("src");i.hidden=true;if(i.previousElementSibling)i.previousElementSibling.hidden=false}});
+ $("#vph").style.display=on?"none":"";renderGal();
+ v.style.display=on?"":"none";
+ if(on){if(!v.getAttribute("src"))v.src=v.dataset.src;if(!matchMedia("(prefers-reduced-motion:reduce)").matches){const p=v.play();if(p)p.catch(()=>{})}}
+ else if(v.getAttribute("src")){v.pause();v.removeAttribute("src");v.load()}
+}
+function renderCk(){
+ $("#ckb").innerHTML=`<b id="ckt">🍪 ${esc(t("ck_t"))}</b><p>${esc(t("ck_b"))} <button class="lk2" data-ck="pol">${esc(LT[lang][4])}</button></p><div class="row"><button class="btn" data-ck="all">${esc(t("ck_a"))}</button><button class="btn" data-ck="none">${esc(t("ck_r"))}</button><button class="btn o" data-ck="cfg">${esc(t("ck_c"))}</button></div>`;
+}
+function renderCkd(){
+ const on=!!(getCk()||{}).m;
+ $("#ckp").innerHTML=`<label class="chk"><input type="checkbox" checked disabled><span><b>${esc(t("ck_n"))}</b><br>${esc(t("ck_nd"))}</span></label><label class="chk"><input id="ckm" type="checkbox"${on?" checked":""}><span><b>${esc(t("ck_m"))}</b><br>${esc(t("ck_md"))}</span></label><div class="row"><button class="btn" data-ck="save">${esc(t("ck_s"))}</button><button class="btn o" data-ck="none">${esc(t("ck_r"))}</button></div>`;
+}
+function ckAct(a){
+ if(a==="all"||a==="media"){setCk(true);$("#ckd").close()}
+ else if(a==="none"){setCk(false);$("#ckd").close()}
+ else if(a==="save"){setCk($("#ckm").checked);$("#ckd").close()}
+ else if(a==="cfg"){renderCkd();$("#ckd").showModal()}
+ else if(a==="pol"){lg=4;renderLegal();$("#leg").showModal()}
+}
+const _al=applyLang;applyLang=l=>{_al(l);renderLegal();renderCk();applyCk();renderRev();renderFlags();renderAi()};
+/* ---- arranque ---- */
+setTheme(ST.get("theme")||"auto");setPal(ST.get("pal2")||"auto");
+const nav=(navigator.language||"es").slice(0,2);
+applyLang(ST.get("lang")||(L[nav]?nav:"es"));
+if(new Date().getDay()===5)cat="fri";
+</script>
+</body>
+</html>
